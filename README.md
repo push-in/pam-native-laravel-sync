@@ -14,7 +14,7 @@ It exists so older Composer projects keep installing safely. The maintained prod
 [![Replacement](https://img.shields.io/badge/replacement-pushinbr%2Fpam--native--sync--laravel-f53003)](https://packagist.org/packages/pushinbr/pam-native-sync-laravel)
 ![Status](https://img.shields.io/badge/status-migration%20only-e3a008)
 
-[Use this instead](#install) · [Migrate](#migrate) · [Support policy](#support-policy) · [Replacement](https://github.com/push-in/pam-native-sync-laravel)
+[Documentation](https://pamphp.com/packages/native-laravel-sync/) · [Use this instead](#install) · [Migrate](#migrate) · [Support policy](#support-policy) · [Replacement](https://github.com/push-in/pam-native-sync-laravel)
 
 </div>
 
@@ -68,6 +68,6 @@ PAM runs PHP natively on servers, desktops and phones. This repository is one pi
 | --- | --- | --- | --- |
 | the runtime and CLI | native desktop apps in PHP | native Android and iOS apps in PHP | every official package and plugin |
 
-<sub>Docs: [push-in.github.io/pam-docs](https://push-in.github.io/pam-docs/introduction/) · [Issues](https://github.com/push-in/pam-native-laravel-sync/issues)</sub>
+<sub>Docs: [pamphp.com](https://pamphp.com/introduction/) · [Issues](https://github.com/push-in/pam-native-laravel-sync/issues)</sub>
 
 <p align="center"><sub><a href="LICENSE">Apache License 2.0</a> · Made in Brazil by Pushin</sub></p>
