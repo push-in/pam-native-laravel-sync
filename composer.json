@@ -9,6 +9,6 @@
     "abandoned": "pushinbr/pam-native-sync-laravel",
     "license": "Apache-2.0",
     "require": {
-        "pushinbr/pam-native-sync-laravel": "^0.2 || ^0.3"
+        "pushinbr/pam-native-sync-laravel": "^0.3.3"
     }
 }

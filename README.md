@@ -40,7 +40,7 @@ pam composer require pushinbr/pam-native-sync-laravel
 pam doctor
 ```
 
-Run the application test suite before committing the new lockfile. Composer may continue to resolve this bridge transitively during a staged migration (it requires `pushinbr/pam-native-sync-laravel` `^0.2 || ^0.3`); application code should target the replacement package directly.
+Run the application test suite before committing the new lockfile. Composer may continue to resolve this bridge transitively during a staged migration (it requires `pushinbr/pam-native-sync-laravel` `^0.3.3`); application code should target the replacement package directly. Version 0.3.0 of this package dropped the 0.2 range, which only allowed a release with known security flaws that no longer installs; see the [changelog](CHANGELOG.md) for what changed since 0.2.
 
 **Why the name changed:** the canonical name groups the server adapter under PAM Native Sync and matches the `pam-native-<capability>-<adapter>` package convention.
 
